@@ -11,3 +11,10 @@
 * Emițătorul deplasează fereastra (o glisează) la fiecare mesaj de confirmare.
 ![Img1](https://lh3.googleusercontent.com/qbhSR_f8Aes27XRKcKFGWRtLu3ycBlyca63XQU7xoG9XZPu8hpN-IO-p7HEhcI37UGHDyfMbwE5JkRvOlyVk6IA8iI6Z-fOc0CK-ultLBnSCE3rHKFXKOs6eMpcf1zJTbDJs-lA_Jbn9KqdhNWnnaph4twmzh4Vc9DrJRwcXEM8s63RKIx8cKvdNeYXGmh7UZheVBABqyjTxbRelA1dT4zeypXU3WDeOWnHly1zcqSn-mCELgzzxonhF_5I-D1qtUdG8SXyt1YLmHQFBl9ux-A3xx2SDS7FoTxAIzvDNnVL70VOVRff_wf7c380_JZaL2wyr1fR3vAuxbkqQuCm_xy1rdc-8EE8SkNG_kJqpqLCqUOz9KTdTkcXOLuFtXNx4sa7eWxfnarxyfKrj42KvgYpJ0suT6rzhPhiIQNjh9rqKxd6o9uQY5TbnD5VoHrsnhJW0jUbhz58v2Q_c262z8QrPLO10cJa4c_6HvQGgCawVeJY8PcwfEz2b0yNcqmTItDEuS8XaTgsyiknnH3Upuy0PsNtY_NF9WfnKhUdWmo5sdJt_mHIjl439zMlt1FF0QflIAvw2HkVez1AaMX-mHGTR87ls-6grOk4Kfygu1J8eOqSNxgrPpZdK3Mn77NjtZDsDGXDTbyVfZ6H5pG0z1KMRuTTRhQDLZ5H5_PG3Q_ouAvBycnNRfDx5J4hMatrxCK-CZtGnJ8-MXtbJz07NVNUE=w956-h260-no?authuser=0)
 
+Figura (a): Un protocol cu fereastră glisantă având 8 pachete în fereastră.
+
+Figura (b): Fereastra glisează astfel încât pachetul 9 poate fi trimis doar când a fost recepționată confirmarea pentru pachetul 1. Doar pachetele neconfirmate sunt retransmise.
+
+&ensp;&ensp;&ensp;&ensp;O dată ce emițătorul a primit o confirmare pentru primul pachet(figura b) fereastra poate aluneca și el trimite următorul pachet.Fereastra continuă să alunece atât timp cât confirmările sunt recepționate.Performanțele protocoalelor cu fereastră glisantă depind de dimensiunea ferestrei și de viteza cu care rețeaua acceptă pachete.
+Cu o fereastră de dimensiune unitară, protocolul cu fereastră glisantă  devine un protocol cu simplă confirmare. Prin creșterea dimensiunii ferestrei este posibilă eliminarea completă a timpului de neutilizare a rețelei. Astfel în stare activă, emițătorul poate transmite pachete cu viteză cu care rețeaua este capabilă să le transmită. Ideea de bază este: deoarece un protocol cu fereastră glisantă adecvat păstrează rețeaua complet încărcată cu pachete, el obține o creștere substanțială de viteză față de un protocol cu simplă confirmare pozitivă.
+
