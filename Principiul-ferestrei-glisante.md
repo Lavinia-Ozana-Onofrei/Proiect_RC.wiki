@@ -6,3 +6,8 @@
 
 
 &ensp;&ensp;&ensp;&ensp;Emițătorul grupează pachetele sale și utlilizează următoarele reguli:
+* Emițătorul poate transmite pachetele din fereastră fără să recepționeze o confirmare (ACK), dar pornește cate un cronometru (care va semnaliza depășirea unui interval de timp prestabilit) pentru fiecare dintre pachete.
+* Receptorul trebuie să confirme fiecare pachet primit, indicând numărul de secvență al ultimului pachet recepționat corect.
+* Emițătorul deplasează fereastra (o glisează) la fiecare mesaj de confirmare.
+
+
